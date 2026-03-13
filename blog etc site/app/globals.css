@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Set global background color */
+body {
+  background-color: #0f0f0f;
+}
+
+/* Custom animations for the icons */
+@keyframes haloSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes haloSpinReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes orbitSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes energyMove {
+  0% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: -200; }
+}
+
+@keyframes animate-shine {
+  0% { transform: translateX(-100%) translateY(-100%) rotate(45deg); }
+  100% { transform: translateX(200%) translateY(200%) rotate(45deg); }
+}
+
+@keyframes animate-shield-shine {
+  0% { transform: translateX(-100%) translateY(-100%) rotate(30deg); }
+  100% { transform: translateX(150%) translateY(150%) rotate(30deg); }
+}
+
+@keyframes animate-check {
+  0% { stroke-dasharray: 0 20; }
+  50% { stroke-dasharray: 10 10; }
+  100% { stroke-dasharray: 20 0; }
+}
+
+@keyframes animate-ring {
+  0% { stroke-dasharray: 0 290; }
+  50% { stroke-dasharray: 145 145; }
+  100% { stroke-dasharray: 290 0; }
+}
+
+.animate-shine {
+  animation: animate-shine 3s ease-in-out infinite;
+}
+
+.animate-shield-shine {
+  animation: animate-shield-shine 4s ease-in-out infinite;
+}
+
+.animate-check {
+  animation: animate-check 2s ease-in-out infinite;
+}
+
+.animate-ring {
+  animation: animate-ring 3s ease-in-out infinite;
+}
